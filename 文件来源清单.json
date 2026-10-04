@@ -1,6 +1,6 @@
 {
   "organized_date": "2026-10-04",
-  "scope": "discussion, historical drafts, recommended v5 and already-downloaded public patent references",
+  "scope": "discussion, historical drafts, preserved v5, recommended v6 and public patent references",
   "note": "Original files are unchanged; formal Word/Markdown bodies and binary figures are copied byte-for-byte. Supporting records may have local paths normalized. This is a curated archive, not all workspace files.",
   "files": [
     {
@@ -1948,6 +1948,384 @@
       "source_sha256": "805ae95e62e8961af41bee28db11f3fee941155a552d1c2c80bdc483c18843e1",
       "repository_sha256": "805ae95e62e8961af41bee28db11f3fee941155a552d1c2c80bdc483c18843e1",
       "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/README.md",
+      "repository_path": "03-当前推荐版/v6-20261004/README.md",
+      "source_sha256": "d0e6c9dcef14c9bdb9f4e5d19d02ce9f37494aad242cb65e21261ef46793e30b",
+      "repository_sha256": "d0e6c9dcef14c9bdb9f4e5d19d02ce9f37494aad242cb65e21261ef46793e30b",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/structure_schema.json",
+      "repository_path": "03-当前推荐版/v6-20261004/structure_schema.json",
+      "source_sha256": "fc6e9e7a93e83e6ca51145cdf56b7c9a1f8a93486ff62cb908842a3aadda4348",
+      "repository_sha256": "fc6e9e7a93e83e6ca51145cdf56b7c9a1f8a93486ff62cb908842a3aadda4348",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/v5修改建议与v6采纳记录.md",
+      "repository_path": "03-当前推荐版/v6-20261004/v5修改建议与v6采纳记录.md",
+      "source_sha256": "1b1454c45ef83c9e22393b31aad59508a551cacd4025f442c1a35466c3129751",
+      "repository_sha256": "1b1454c45ef83c9e22393b31aad59508a551cacd4025f442c1a35466c3129751",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/v5到v6文字差异.md",
+      "repository_path": "03-当前推荐版/v6-20261004/v5到v6文字差异.md",
+      "source_sha256": "c3ad246e44038a31fe0405742b235d27352c3bfa5cd421f8aee5c56d87c14b43",
+      "repository_sha256": "c3ad246e44038a31fe0405742b235d27352c3bfa5cd421f8aee5c56d87c14b43",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/件号登记表.json",
+      "repository_path": "03-当前推荐版/v6-20261004/件号登记表.json",
+      "source_sha256": "4e237bb23070ee5c318d4179040a9ad289750ec7aac6da485f7635d7011de283",
+      "repository_sha256": "4e237bb23070ee5c318d4179040a9ad289750ec7aac6da485f7635d7011de283",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/六足桩基旁站机器人_v6审阅修订版.docx",
+      "repository_path": "03-当前推荐版/v6-20261004/六足桩基旁站机器人_v6审阅修订版.docx",
+      "source_sha256": "714b926276d53565f244121786f5b896990468681c7912544d0d3329b91b7ad1",
+      "repository_sha256": "714b926276d53565f244121786f5b896990468681c7912544d0d3329b91b7ad1",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/复核记录.md",
+      "repository_path": "03-当前推荐版/v6-20261004/复核记录.md",
+      "source_sha256": "0ca1c92d930040908f57e79be71d3c510b6aef42c7861b1b83c0c92e92e4079e",
+      "repository_sha256": "0ca1c92d930040908f57e79be71d3c510b6aef42c7861b1b83c0c92e92e4079e",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/完整专利在线阅读.md",
+      "repository_path": "03-当前推荐版/v6-20261004/完整专利在线阅读.md",
+      "source_sha256": "f4e36580c200661ea1dd8cc1db5524bf080525d8eaeaf76ead5543c087e567ef",
+      "repository_sha256": "f4e36580c200661ea1dd8cc1db5524bf080525d8eaeaf76ead5543c087e567ef",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/本版阅读说明.md",
+      "repository_path": "03-当前推荐版/v6-20261004/本版阅读说明.md",
+      "source_sha256": "37c06a41d6f0176eb3d9c3043c7d2eda3eb1fb75445609124022fb7ce2105fb4",
+      "repository_sha256": "37c06a41d6f0176eb3d9c3043c7d2eda3eb1fb75445609124022fb7ce2105fb4",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/权利要求与结构依据对照.md",
+      "repository_path": "03-当前推荐版/v6-20261004/权利要求与结构依据对照.md",
+      "source_sha256": "965c75199c8b7c7bba4e0ee5c90ec17fa22d2a57709430a65201b9df752d5eb7",
+      "repository_sha256": "965c75199c8b7c7bba4e0ee5c90ec17fa22d2a57709430a65201b9df752d5eb7",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/权利要求书.docx",
+      "repository_path": "03-当前推荐版/v6-20261004/权利要求书.docx",
+      "source_sha256": "793c4536a5b8ad684e594191287fc9a69e41a1e67d4e0d24fd4605e4955bbc72",
+      "repository_sha256": "793c4536a5b8ad684e594191287fc9a69e41a1e67d4e0d24fd4605e4955bbc72",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/权利要求书.md",
+      "repository_path": "03-当前推荐版/v6-20261004/权利要求书.md",
+      "source_sha256": "a2feee2ba935a644e61ac5db7c36cc1c0a1e8b8e00fd1c0ad03b1fa033832b9f",
+      "repository_sha256": "a2feee2ba935a644e61ac5db7c36cc1c0a1e8b8e00fd1c0ad03b1fa033832b9f",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/标号核对.md",
+      "repository_path": "03-当前推荐版/v6-20261004/标号核对.md",
+      "source_sha256": "562a3220c37bfa5ed8bf8d84e768e5b4a82138359202f4adabf0ae019f9c4011",
+      "repository_sha256": "562a3220c37bfa5ed8bf8d84e768e5b4a82138359202f4adabf0ae019f9c4011",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/格式核对与修订说明.md",
+      "repository_path": "03-当前推荐版/v6-20261004/格式核对与修订说明.md",
+      "source_sha256": "1a34911da9e604d9a2709cde538acf9d9259ba7a28260fa3e87bc17ddbde5561",
+      "repository_sha256": "1a34911da9e604d9a2709cde538acf9d9259ba7a28260fa3e87bc17ddbde5561",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/申请文件修订对话记录.md",
+      "repository_path": "03-当前推荐版/v6-20261004/申请文件修订对话记录.md",
+      "source_sha256": "e4355aea160f584358019757c750baf9ba26051219916bc1815cc25ef66fee18",
+      "repository_sha256": "e4355aea160f584358019757c750baf9ba26051219916bc1815cc25ef66fee18",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/说明书.docx",
+      "repository_path": "03-当前推荐版/v6-20261004/说明书.docx",
+      "source_sha256": "2c4d4d51cc1dd4a11e61247e1b1cdaee1bf1663313a8f5170dbb5f933b229e6d",
+      "repository_sha256": "2c4d4d51cc1dd4a11e61247e1b1cdaee1bf1663313a8f5170dbb5f933b229e6d",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/说明书.md",
+      "repository_path": "03-当前推荐版/v6-20261004/说明书.md",
+      "source_sha256": "2fcc920f0e90a9a82e3a42eb6710abf59fa38c80d74a8a9b072c79b7515cbfe4",
+      "repository_sha256": "2fcc920f0e90a9a82e3a42eb6710abf59fa38c80d74a8a9b072c79b7515cbfe4",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/说明书摘要.docx",
+      "repository_path": "03-当前推荐版/v6-20261004/说明书摘要.docx",
+      "source_sha256": "bb22c611b1340f162824a785f0637445dbd721618da58249aa0e6917c3da41e5",
+      "repository_sha256": "bb22c611b1340f162824a785f0637445dbd721618da58249aa0e6917c3da41e5",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/说明书摘要.md",
+      "repository_path": "03-当前推荐版/v6-20261004/说明书摘要.md",
+      "source_sha256": "04c087be71d41ef6795966f5699a81ebee5d96a787c8c6b508ae76dcef3e68b4",
+      "repository_sha256": "04c087be71d41ef6795966f5699a81ebee5d96a787c8c6b508ae76dcef3e68b4",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/说明书附图.docx",
+      "repository_path": "03-当前推荐版/v6-20261004/说明书附图.docx",
+      "source_sha256": "0a55c39f2cef68a217e0c473b5a362ca367b5d7548132943f9c1319794e86e0d",
+      "repository_sha256": "0a55c39f2cef68a217e0c473b5a362ca367b5d7548132943f9c1319794e86e0d",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/说明书附图.md",
+      "repository_path": "03-当前推荐版/v6-20261004/说明书附图.md",
+      "source_sha256": "5b82643fd0b49cafbcca1570d3eca71b63165c3c43ffef7ca5ed5fdc0309d22f",
+      "repository_sha256": "5b82643fd0b49cafbcca1570d3eca71b63165c3c43ffef7ca5ed5fdc0309d22f",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/问题清单.md",
+      "repository_path": "03-当前推荐版/v6-20261004/问题清单.md",
+      "source_sha256": "a1ff3276f7540a562bbf0c4deddca8315e5374626d3fbe615ae498050ec410dc",
+      "repository_sha256": "a1ff3276f7540a562bbf0c4deddca8315e5374626d3fbe615ae498050ec410dc",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图1.png",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图1.png",
+      "source_sha256": "e4d2d63fafca46cd761f568f9c8845189e5205b8eab545f3af81728b2dc692e7",
+      "repository_sha256": "e4d2d63fafca46cd761f568f9c8845189e5205b8eab545f3af81728b2dc692e7",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图1.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图1.svg",
+      "source_sha256": "e846407ecb05e198cef5ada420e324155763433e4589dbb902f43682e5970248",
+      "repository_sha256": "e846407ecb05e198cef5ada420e324155763433e4589dbb902f43682e5970248",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图2.png",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图2.png",
+      "source_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "repository_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图2.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图2.svg",
+      "source_sha256": "63ec50b1491212b57174800aa5bbe78f32da520d3685b0f04bfde7310d0713e5",
+      "repository_sha256": "63ec50b1491212b57174800aa5bbe78f32da520d3685b0f04bfde7310d0713e5",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图3.png",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图3.png",
+      "source_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "repository_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图3.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图3.svg",
+      "source_sha256": "2f0a1d19e72e06527e8d230c030382d1bb14c56f9c74cda7aa62ec62b6b1bac3",
+      "repository_sha256": "2f0a1d19e72e06527e8d230c030382d1bb14c56f9c74cda7aa62ec62b6b1bac3",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图4.png",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图4.png",
+      "source_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "repository_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图4.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图4.svg",
+      "source_sha256": "b0274db77b97f1747c4c104188781b26cbade4adee2dfb4e5e1bdf5402d0f0d0",
+      "repository_sha256": "b0274db77b97f1747c4c104188781b26cbade4adee2dfb4e5e1bdf5402d0f0d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图5.png",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图5.png",
+      "source_sha256": "94f949ed361e90b87903cfdea1cfcbd942703bcc2ce41b73b180a37e460ba0d0",
+      "repository_sha256": "94f949ed361e90b87903cfdea1cfcbd942703bcc2ce41b73b180a37e460ba0d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图5.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图5.svg",
+      "source_sha256": "4778e0c24246b8612983d2f2314c3af056b51ac52a7b4fac4cd51cb7ff553dee",
+      "repository_sha256": "4778e0c24246b8612983d2f2314c3af056b51ac52a7b4fac4cd51cb7ff553dee",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图6.png",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图6.png",
+      "source_sha256": "4b08b9e6f5b349402b303203cc1406d663afe738cd1c603820ad08c5645fed3a",
+      "repository_sha256": "4b08b9e6f5b349402b303203cc1406d663afe738cd1c603820ad08c5645fed3a",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/图6.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/图6.svg",
+      "source_sha256": "a98ae4dcbc50b865b384dffb22f321eb948002c031a36e67621a334a73777b8a",
+      "repository_sha256": "a98ae4dcbc50b865b384dffb22f321eb948002c031a36e67621a334a73777b8a",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/figures/摘要附图.png",
+      "repository_path": "03-当前推荐版/v6-20261004/figures/摘要附图.png",
+      "source_sha256": "e4d2d63fafca46cd761f568f9c8845189e5205b8eab545f3af81728b2dc692e7",
+      "repository_sha256": "e4d2d63fafca46cd761f568f9c8845189e5205b8eab545f3af81728b2dc692e7",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/v6修订依据补充说明.md",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/v6修订依据补充说明.md",
+      "source_sha256": "3c609ba82b345f1c5fbae8870b826d9930fdec7e6fb3f938e7c40d3f244b4656",
+      "repository_sha256": "3c609ba82b345f1c5fbae8870b826d9930fdec7e6fb3f938e7c40d3f244b4656",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/主体外形参考模型.png",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/主体外形参考模型.png",
+      "source_sha256": "1631db42656bea4a6af31a8fbb6b681fdbf91e37bf3c2057a316f72f1b48f9e5",
+      "repository_sha256": "1631db42656bea4a6af31a8fbb6b681fdbf91e37bf3c2057a316f72f1b48f9e5",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/本轮结构深化交底.md",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/本轮结构深化交底.md",
+      "source_sha256": "52b11c712cb0e8684dd372f4af3eca5d454e5d046f681b008daa35e2577fe20b",
+      "repository_sha256": "52b11c712cb0e8684dd372f4af3eca5d454e5d046f681b008daa35e2577fe20b",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/用户参考草图.jpg",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/用户参考草图.jpg",
+      "source_sha256": "bde130db6af372579d32dd6e4c00e01f34a0cc56b1b01503b7c7aed256ef83d8",
+      "repository_sha256": "bde130db6af372579d32dd6e4c00e01f34a0cc56b1b01503b7c7aed256ef83d8",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/draw_body_revision.py",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/draw_body_revision.py",
+      "source_sha256": "0dc008ce6a17a4f94e3a5f5cf70dda2d56021b1fb3a16eba233c3e00b1ebef60",
+      "repository_sha256": "0dc008ce6a17a4f94e3a5f5cf70dda2d56021b1fb3a16eba233c3e00b1ebef60",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/render_body_revision.cjs",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/render_body_revision.cjs",
+      "source_sha256": "1ce1fe7f60f8bbb45ef1943ee43aced3ee0ab1a4d0367ac398fa8612dd6346eb",
+      "repository_sha256": "1ce1fe7f60f8bbb45ef1943ee43aced3ee0ab1a4d0367ac398fa8612dd6346eb",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图1.png",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图1.png",
+      "source_sha256": "e4d2d63fafca46cd761f568f9c8845189e5205b8eab545f3af81728b2dc692e7",
+      "repository_sha256": "e4d2d63fafca46cd761f568f9c8845189e5205b8eab545f3af81728b2dc692e7",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图1.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图1.svg",
+      "source_sha256": "978b95f7f543cacbca7f5ee096a991c45ec5692098db9e49761f3ebf5f8031ee",
+      "repository_sha256": "978b95f7f543cacbca7f5ee096a991c45ec5692098db9e49761f3ebf5f8031ee",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图2.png",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图2.png",
+      "source_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "repository_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图2.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图2.svg",
+      "source_sha256": "67a81acc3112f20f7f7852029164181f0566313f53680d640801e114fc292153",
+      "repository_sha256": "67a81acc3112f20f7f7852029164181f0566313f53680d640801e114fc292153",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图3.png",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图3.png",
+      "source_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "repository_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图3.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图3.svg",
+      "source_sha256": "f5cc6858f38f9db44c12ede118f1ee206f5bd0c0d2a6002d95148ca7f26b7c1d",
+      "repository_sha256": "f5cc6858f38f9db44c12ede118f1ee206f5bd0c0d2a6002d95148ca7f26b7c1d",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图4.png",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图4.png",
+      "source_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "repository_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图4.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图4.svg",
+      "source_sha256": "0db1a28b6b8044a8b276378826ed21273c5214397e0a6221bd7bef1359f72778",
+      "repository_sha256": "0db1a28b6b8044a8b276378826ed21273c5214397e0a6221bd7bef1359f72778",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图5.png",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图5.png",
+      "source_sha256": "94f949ed361e90b87903cfdea1cfcbd942703bcc2ce41b73b180a37e460ba0d0",
+      "repository_sha256": "94f949ed361e90b87903cfdea1cfcbd942703bcc2ce41b73b180a37e460ba0d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图5.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图5.svg",
+      "source_sha256": "2fce58e334058e68f22d09b1025f19c6418e1fb3ffad044c9da35d2ad994e3bc",
+      "repository_sha256": "2fce58e334058e68f22d09b1025f19c6418e1fb3ffad044c9da35d2ad994e3bc",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图6.png",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图6.png",
+      "source_sha256": "4b08b9e6f5b349402b303203cc1406d663afe738cd1c603820ad08c5645fed3a",
+      "repository_sha256": "4b08b9e6f5b349402b303203cc1406d663afe738cd1c603820ad08c5645fed3a",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/线稿/图6.svg",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/线稿/图6.svg",
+      "source_sha256": "72c5a14a97baac3c2213f11f26f75f0e91f92a5afd9430d781f51c482eadd7ed",
+      "repository_sha256": "72c5a14a97baac3c2213f11f26f75f0e91f92a5afd9430d781f51c482eadd7ed",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/六足桩基智能旁站机器人_20261004171854/设计依据/背景技术核实记录.md",
+      "repository_path": "03-当前推荐版/v6-20261004/设计依据/背景技术核实记录.md",
+      "source_sha256": "8b04aaa6febb7f420bbc82b6148d5c1d115b3c3512f921bd13862266f9ad20e9",
+      "repository_sha256": "8b04aaa6febb7f420bbc82b6148d5c1d115b3c3512f921bd13862266f9ad20e9",
+      "supporting_record_paths_normalized": false
     }
   ],
   "derived_reading_files": [
@@ -1973,6 +2351,67 @@
         }
       ],
       "repository_sha256": "0025784d913b5209815308ba384b7b2b9822d16309bed0ef77f60d1d287feb5d"
+    },
+    {
+      "repository_path": "03-当前推荐版/v6-20261004/完整专利在线阅读.md",
+      "purpose": "合并v6四份Markdown正文，正文不改写",
+      "source_files": [
+        {
+          "repository_path": "03-当前推荐版/v6-20261004/说明书摘要.md",
+          "sha256": "04c087be71d41ef6795966f5699a81ebee5d96a787c8c6b508ae76dcef3e68b4"
+        },
+        {
+          "repository_path": "03-当前推荐版/v6-20261004/权利要求书.md",
+          "sha256": "a2feee2ba935a644e61ac5db7c36cc1c0a1e8b8e00fd1c0ad03b1fa033832b9f"
+        },
+        {
+          "repository_path": "03-当前推荐版/v6-20261004/说明书.md",
+          "sha256": "2fcc920f0e90a9a82e3a42eb6710abf59fa38c80d74a8a9b072c79b7515cbfe4"
+        },
+        {
+          "repository_path": "03-当前推荐版/v6-20261004/说明书附图.md",
+          "sha256": "5b82643fd0b49cafbcca1570d3eca71b63165c3c43ffef7ca5ed5fdc0309d22f"
+        }
+      ],
+      "repository_sha256": "f4e36580c200661ea1dd8cc1db5524bf080525d8eaeaf76ead5543c087e567ef"
+    }
+  ],
+  "last_revision_date": "2026-10-04",
+  "revision_supporting_files": [
+    {
+      "repository_path": "README.md",
+      "purpose": "v6目录导航或用户建议采纳记录",
+      "repository_sha256": "688cdfbd0a9972a3df7d3cc148f58f51764d42cda380d17cda8d683c31f12ffb"
+    },
+    {
+      "repository_path": "03-当前推荐版/README.md",
+      "purpose": "v6目录导航或用户建议采纳记录",
+      "repository_sha256": "5a5879b05ae9279e3027e31e4f6f7770714b2646304abba5a22d198e72ad098c"
+    },
+    {
+      "repository_path": "版本记录.md",
+      "purpose": "v6目录导航或用户建议采纳记录",
+      "repository_sha256": "af3f25c26a0baf5005b6dc634865af2354c12c0731752a3bec1a1df1c9ffa029"
+    },
+    {
+      "repository_path": "00-阅读指南/专利材料怎么用.md",
+      "purpose": "v6目录导航或用户建议采纳记录",
+      "repository_sha256": "0dcdea45aef119e14e3748f3dc0cb7d1b9c7e000db5253dd867a4d0ea25bde42"
+    },
+    {
+      "repository_path": "00-阅读指南/图1到图6怎么看.md",
+      "purpose": "v6目录导航或用户建议采纳记录",
+      "repository_sha256": "08ac63d980ddc90ccb77197f1dc9df71c7c5031c7007c4b8e338c26308f85a16"
+    },
+    {
+      "repository_path": "01-讨论与设计/README.md",
+      "purpose": "v6目录导航或用户建议采纳记录",
+      "repository_sha256": "bf03db0a7008743ccdf5d19ee05999082778bc88058f0eec5844e03d443cacce"
+    },
+    {
+      "repository_path": "01-讨论与设计/v5修改建议与v6采纳记录_20261004.md",
+      "purpose": "v6目录导航或用户建议采纳记录",
+      "repository_sha256": "52ca25334681ca30fafb9cfe1af984f5ca573f8aacf99ea35df84faa25dbc954"
     }
   ]
 }

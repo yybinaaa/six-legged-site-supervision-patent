@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1460" viewBox="0 0 1200 1460"><rect width="1200" height="1460" fill="white"/><g stroke="black" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<rect x="303" y="148" width="594" height="445" rx="7" stroke-width="3.8" fill="white"/>
+<rect x="320" y="166" width="560" height="410" rx="2" stroke-width="1.8" fill="white"/>
+<rect x="286" y="593" width="628" height="32" rx="3" stroke-width="3.6" fill="white"/>
+<polygon points="374.00,255.00 826.00,255.00 856.00,285.00 344.00,285.00" stroke-width="3" fill="white"/>
+<polygon points="344.00,285.00 374.00,255.00 374.00,313.00 344.00,326.00" stroke-width="2.6" fill="white"/>
+<polygon points="826.00,255.00 856.00,285.00 856.00,326.00 826.00,313.00" stroke-width="2.6" fill="white"/>
+<rect x="406" y="307" width="388" height="151" rx="3" stroke-width="3.2" fill="white"/>
+<rect x="418" y="319" width="364" height="127" rx="1" stroke-width="2" fill="white"/>
+<circle cx="502" cy="380" r="40" stroke-width="3" fill="white"/>
+<circle cx="502" cy="380" r="29" stroke-width="2.6" fill="white"/>
+<circle cx="502" cy="380" r="14" stroke-width="1.7" fill="white"/>
+<circle cx="698" cy="380" r="40" stroke-width="3" fill="white"/>
+<circle cx="698" cy="380" r="29" stroke-width="2.6" fill="white"/>
+<circle cx="698" cy="380" r="14" stroke-width="1.7" fill="white"/>
+<circle cx="426" cy="325" r="3.8" stroke-width="1.8" fill="white"/>
+<circle cx="426" cy="440" r="3.8" stroke-width="1.8" fill="white"/>
+<circle cx="774" cy="325" r="3.8" stroke-width="1.8" fill="white"/>
+<circle cx="774" cy="440" r="3.8" stroke-width="1.8" fill="white"/>
+<circle cx="333" cy="180" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="333" cy="315" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="333" cy="558" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="867" cy="180" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="867" cy="315" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="867" cy="558" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="460" cy="180" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="460" cy="558" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="740" cy="180" r="3" stroke-width="1.6" fill="white"/>
+<circle cx="740" cy="558" r="3" stroke-width="1.6" fill="white"/>
+<text x="55" y="225" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">66</text>
+<path d="M 105.92 214.44 L 208.00 214.00 L 376.00 270.00" stroke-width="1.9" fill="none"/>
+<circle cx="376" cy="270" r="2.6" stroke-width="0" fill="black"/>
+<text x="55" y="364" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">42</text>
+<path d="M 105.92 353.44 L 207.00 352.00 L 414.00 343.00" stroke-width="1.9" fill="none"/>
+<circle cx="414" cy="343" r="2.6" stroke-width="0" fill="black"/>
+<text x="55" y="451" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">4</text>
+<path d="M 85.46 440.44 L 209.00 440.00 L 500.00 389.00" stroke-width="1.9" fill="none"/>
+<circle cx="500" cy="389" r="2.6" stroke-width="0" fill="black"/>
+<text x="1100" y="215" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">1</text>
+<path d="M 1069.54 204.44 L 993.00 204.00 L 883.00 193.00" stroke-width="1.9" fill="none"/>
+<circle cx="883" cy="193" r="2.6" stroke-width="0" fill="black"/>
+<text x="1100" y="615" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">2</text>
+<path d="M 1069.54 604.44 L 988.00 604.00 L 891.00 612.00" stroke-width="1.9" fill="none"/>
+<circle cx="891" cy="612" r="2.6" stroke-width="0" fill="black"/>
+<rect x="125" y="916" width="364" height="186" rx="3" stroke-width="3" fill="white"/>
+<rect x="165" y="941" width="88" height="114" rx="4" stroke-width="2.6" fill="white"/>
+<circle cx="209" cy="994" r="28" stroke-width="2.6" fill="white"/>
+<circle cx="209" cy="994" r="16" stroke-width="1.5" fill="white"/>
+<circle cx="172" cy="950" r="2.4" stroke-width="1.3" fill="white"/>
+<circle cx="172" cy="1045" r="2.4" stroke-width="1.3" fill="white"/>
+<circle cx="246" cy="950" r="2.4" stroke-width="1.3" fill="white"/>
+<circle cx="246" cy="1045" r="2.4" stroke-width="1.3" fill="white"/>
+<rect x="349" y="941" width="88" height="114" rx="4" stroke-width="2.6" fill="white"/>
+<circle cx="393" cy="994" r="28" stroke-width="2.6" fill="white"/>
+<circle cx="393" cy="994" r="16" stroke-width="1.5" fill="white"/>
+<circle cx="356" cy="950" r="2.4" stroke-width="1.3" fill="white"/>
+<circle cx="356" cy="1045" r="2.4" stroke-width="1.3" fill="white"/>
+<circle cx="430" cy="950" r="2.4" stroke-width="1.3" fill="white"/>
+<circle cx="430" cy="1045" r="2.4" stroke-width="1.3" fill="white"/>
+<circle cx="148" cy="943" r="6.5" stroke-width="2.2" fill="white"/>
+<polygon points="465.00,1058.00 472.00,1065.00 465.00,1072.00 458.00,1065.00" stroke-width="2.2" fill="white"/>
+<rect x="147" y="1102" width="319" height="17" rx="1" stroke-width="2.6" fill="white"/>
+<path d="M 166.00 1119.00 L 166.00 1258.00 L 148.00 1258.00 L 148.00 1119.00" stroke-width="2.6" fill="none"/>
+<path d="M 447.00 1119.00 L 447.00 1258.00 L 465.00 1258.00 L 465.00 1119.00" stroke-width="2.6" fill="none"/>
+<rect x="132" y="1258" width="350" height="23" rx="1" stroke-width="3" fill="white"/>
+<text x="30" y="850" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">40</text>
+<path d="M 80.92 839.44 L 105.00 871.00 L 137.00 929.00" stroke-width="1.9" fill="none"/>
+<circle cx="137" cy="929" r="2.6" stroke-width="0" fill="black"/>
+<text x="30" y="975" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">41</text>
+<path d="M 80.92 964.44 L 110.00 964.00 L 148.00 943.00" stroke-width="1.9" fill="none"/>
+<circle cx="148" cy="943" r="2.6" stroke-width="0" fill="black"/>
+<text x="580" y="1110" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">41</text>
+<path d="M 529.08 1099.44 L 520.00 1099.00 L 465.00 1065.00" stroke-width="1.9" fill="none"/>
+<circle cx="465" cy="1065" r="2.6" stroke-width="0" fill="black"/>
+<text x="30" y="1230" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">22</text>
+<path d="M 80.92 1219.44 L 105.00 1219.00 L 160.00 1201.00" stroke-width="1.9" fill="none"/>
+<circle cx="160" cy="1201" r="2.6" stroke-width="0" fill="black"/>
+<text x="550" y="1350" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">2</text>
+<path d="M 519.54 1339.44 L 493.00 1339.00 L 465.00 1270.00" stroke-width="1.9" fill="none"/>
+<circle cx="465" cy="1270" r="2.6" stroke-width="0" fill="black"/>
+<rect x="793" y="825" width="26" height="470" rx="0" stroke-width="3.5" fill="white"/>
+<rect x="790" y="955" width="34" height="123" rx="0" stroke-width="0" fill="white"/>
+<path d="M 793.00 825.00 L 793.00 955.00 L 819.00 955.00" stroke-width="3.5" fill="none"/>
+<path d="M 793.00 1078.00 L 793.00 1295.00 L 819.00 1295.00 L 819.00 1078.00" stroke-width="3.5" fill="none"/>
+<rect x="907" y="935" width="18" height="174" rx="0" stroke-width="3" fill="white"/>
+<rect x="835" y="976" width="72" height="83" rx="4" stroke-width="3" fill="white"/>
+<rect x="816" y="989" width="19" height="57" rx="2" stroke-width="2.6" fill="white"/>
+<rect x="787" y="967" width="20" height="98" rx="1" stroke-width="2.2" fill="white"/>
+<rect x="783" y="986" width="26" height="60" rx="0" stroke-width="0" fill="white"/>
+<path d="M 787.00 967.00 L 807.00 967.00 L 807.00 985.00 L 787.00 985.00 L 787.00 967.00" stroke-width="2.2" fill="none"/>
+<path d="M 787.00 1046.00 L 807.00 1046.00 L 807.00 1065.00 L 787.00 1065.00 L 787.00 1046.00" stroke-width="2.2" fill="none"/>
+<rect x="762" y="953" width="25" height="124" rx="1" stroke-width="3" fill="white"/>
+<rect x="763" y="975" width="24" height="81" rx="0" stroke-width="0" fill="white"/>
+<path d="M 762.00 953.00 L 787.00 953.00 L 787.00 975.00 L 762.00 975.00 L 762.00 953.00" stroke-width="3" fill="none"/>
+<path d="M 762.00 1056.00 L 787.00 1056.00 L 787.00 1077.00 L 762.00 1077.00 L 762.00 1056.00" stroke-width="3" fill="none"/>
+<path d="M 774.00 975.00 L 774.00 1056.00" stroke-width="2.1" fill="none"/>
+<path d="M 925.00 1069.00 L 992.00 1069.00 L 992.00 1295.00" stroke-width="3" fill="none"/>
+<path d="M 925.00 1087.00 L 974.00 1087.00 L 974.00 1295.00" stroke-width="3" fill="none"/>
+<rect x="746" y="1295" width="310" height="24" rx="0" stroke-width="3.5" fill="white"/>
+<path d="M 906.00 952.00 L 947.00 952.00" stroke-width="2.1" fill="none"/>
+<circle cx="946" cy="952" r="4" stroke-width="1.8" fill="white"/>
+<path d="M 906.00 1091.00 L 947.00 1091.00" stroke-width="2.1" fill="none"/>
+<circle cx="946" cy="1091" r="4" stroke-width="1.8" fill="white"/>
+<rect x="777" y="1160" width="54" height="22" rx="1" stroke-width="2.6" fill="white"/>
+<rect x="790" y="1153" width="28" height="36" rx="1" stroke-width="2.6" fill="white"/>
+<path d="M 907.00 1016.00 L 959.00 1016.00 L 1028.00 1099.00 L 1028.00 1210.00" stroke-width="2.2" fill="none"/>
+<path d="M 706.00 1171.00 L 777.00 1171.00 L 831.00 1171.00 L 870.00 1171.00 L 905.00 1150.00" stroke-width="2.2" fill="none"/>
+<path d="M 793.00 883.00 L 706.00 861.00 L 701.00 878.00 L 792.00 903.00" stroke-width="3" fill="none"/>
+<text x="620" y="780" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">66</text>
+<path d="M 670.92 769.44 L 690.00 800.00 L 724.00 868.00" stroke-width="1.9" fill="none"/>
+<circle cx="724" cy="868" r="2.6" stroke-width="0" fill="black"/>
+<text x="1103" y="841" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">1</text>
+<path d="M 1072.54 830.44 L 1010.00 830.00 L 814.00 862.00" stroke-width="1.9" fill="none"/>
+<circle cx="814" cy="862" r="2.6" stroke-width="0" fill="black"/>
+<text x="1103" y="930" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">40</text>
+<path d="M 1052.08 919.44 L 1010.00 919.00 L 916.00 944.00" stroke-width="1.9" fill="none"/>
+<circle cx="916" cy="944" r="2.6" stroke-width="0" fill="black"/>
+<text x="1103" y="1010" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">4</text>
+<path d="M 1072.54 999.44 L 1010.00 997.00 L 889.00 1000.00" stroke-width="1.9" fill="none"/>
+<circle cx="889" cy="1000" r="2.6" stroke-width="0" fill="black"/>
+<text x="633" y="929" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">44</text>
+<path d="M 683.92 918.44 L 723.00 918.00 L 796.00 977.00" stroke-width="1.9" fill="none"/>
+<circle cx="796" cy="977" r="2.6" stroke-width="0" fill="black"/>
+<text x="633" y="1078" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">42</text>
+<path d="M 683.92 1067.44 L 722.00 1067.00 L 772.00 1067.00" stroke-width="1.9" fill="none"/>
+<circle cx="772" cy="1067" r="2.6" stroke-width="0" fill="black"/>
+<text x="634" y="1201" fill="black" stroke="none" text-anchor="start" font-family="Arial,sans-serif" font-size="33">64</text>
+<path d="M 684.92 1190.44 L 719.00 1190.00 L 802.00 1171.00" stroke-width="1.9" fill="none"/>
+<circle cx="802" cy="1171" r="2.6" stroke-width="0" fill="black"/>
+<text x="1143" y="1213" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">57</text>
+<path d="M 1092.08 1202.44 L 1100.00 1203.00 L 1028.00 1208.00" stroke-width="1.9" fill="none"/>
+<circle cx="1028" cy="1208" r="2.6" stroke-width="0" fill="black"/>
+<text x="1103" y="1324" fill="black" stroke="none" text-anchor="end" font-family="Arial,sans-serif" font-size="33">22</text>
+<path d="M 1052.08 1313.44 L 1010.00 1310.00 L 984.00 1266.00" stroke-width="1.9" fill="none"/>
+<circle cx="984" cy="1266" r="2.6" stroke-width="0" fill="black"/></g></svg>
