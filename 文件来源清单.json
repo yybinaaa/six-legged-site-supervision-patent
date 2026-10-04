@@ -1949,5 +1949,30 @@
       "repository_sha256": "805ae95e62e8961af41bee28db11f3fee941155a552d1c2c80bdc483c18843e1",
       "supporting_record_paths_normalized": false
     }
+  ],
+  "derived_reading_files": [
+    {
+      "repository_path": "03-当前推荐版/v5-20261003/完整专利在线阅读.md",
+      "purpose": "将现存四份第五版Markdown正文合并为GitHub在线阅读页，正文未改写",
+      "source_files": [
+        {
+          "repository_path": "03-当前推荐版/v5-20261003/说明书摘要.md",
+          "sha256": "32a7ac67dfe5d514073884a6fd9fa452249af5df63d841e1ef8efb1e16120e7c"
+        },
+        {
+          "repository_path": "03-当前推荐版/v5-20261003/权利要求书.md",
+          "sha256": "ebf6d1b7e670bec4d92ccaedc1ee943e35f05a43823afec4b2682d407f899ab3"
+        },
+        {
+          "repository_path": "03-当前推荐版/v5-20261003/说明书.md",
+          "sha256": "bb927e5d2b5a32bdd94bfe3bf03a95bb7250fa30c276fe3c7d5488ea0c822d47"
+        },
+        {
+          "repository_path": "03-当前推荐版/v5-20261003/说明书附图.md",
+          "sha256": "5b82643fd0b49cafbcca1570d3eca71b63165c3c43ffef7ca5ed5fdc0309d22f"
+        }
+      ],
+      "repository_sha256": "0025784d913b5209815308ba384b7b2b9822d16309bed0ef77f60d1d287feb5d"
+    }
   ]
 }
