@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "patent_type": "utility_model",
+  "mode": "disclosure",
+  "schema_ref": "structure_schema.json",
+  "theme_summary": "盒体内计算单元、下部六足与前置双目摄像头的组合布局",
+  "figures": [
+    {
+      "fig": 1,
+      "kind": "lineart",
+      "role": "assembly",
+      "path": "figures/总布置.png",
+      "covers": [
+        "1",
+        "3",
+        "4"
+      ],
+      "use_in_disclosure": true,
+      "relates_to": []
+    },
+    {
+      "fig": 2,
+      "kind": "lineart",
+      "role": "connection",
+      "path": "figures/连接示意.png",
+      "covers": [
+        "1",
+        "2",
+        "4"
+      ],
+      "use_in_disclosure": true,
+      "relates_to": [
+        {
+          "fig": 1,
+          "relation": "alternate_view"
+        }
+      ]
+    }
+  ]
+}

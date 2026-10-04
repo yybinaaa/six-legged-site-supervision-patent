@@ -1,0 +1,6 @@
+# 保留各版源文件字节，避免上传时转换历史文本的换行。
+* -text
+*.docx binary
+*.png binary
+*.jpg binary
+*.pdf binary

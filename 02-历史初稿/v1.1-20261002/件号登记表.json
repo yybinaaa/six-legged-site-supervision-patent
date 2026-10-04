@@ -1,0 +1,62 @@
+{
+  "parts": [
+    {
+      "id": "1",
+      "name": "盒体",
+      "figures": [
+        1,
+        2
+      ],
+      "claims": [
+        1
+      ],
+      "specification": true
+    },
+    {
+      "id": "2",
+      "name": "计算单元",
+      "figures": [
+        2
+      ],
+      "claims": [
+        1
+      ],
+      "specification": true
+    },
+    {
+      "id": "3",
+      "name": "腿部",
+      "figures": [
+        1
+      ],
+      "claims": [
+        1,
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "4",
+      "name": "双目摄像头",
+      "figures": [
+        1,
+        2
+      ],
+      "claims": [
+        1,
+        3
+      ],
+      "specification": true
+    }
+  ],
+  "figures": [
+    {
+      "fig": 1,
+      "kind": "lineart"
+    },
+    {
+      "fig": 2,
+      "kind": "lineart"
+    }
+  ]
+}

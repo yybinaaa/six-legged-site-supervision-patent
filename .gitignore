@@ -1,0 +1,17 @@
+# 临时渲染、缓存、运行环境及凭据不进入专利材料档案
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+__pycache__/
+.tools/
+.venv/
+node_modules/
+qa/
+.env
+.env.*
+*.key
+*.pem
+*.pt
+*.onnx
+runs/

@@ -1,0 +1,435 @@
+{
+  "parts": [
+    {
+      "id": "1",
+      "name": "盒体",
+      "figures": [
+        1,
+        4
+      ],
+      "claims": [
+        1,
+        4,
+        6,
+        7,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "2",
+      "name": "承载底架",
+      "figures": [
+        1,
+        2,
+        4
+      ],
+      "claims": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "3",
+      "name": "腿部总成",
+      "figures": [
+        1
+      ],
+      "claims": [
+        1,
+        2,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "31",
+      "name": "髋回转座",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "32",
+      "name": "上腿杆",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "33",
+      "name": "下腿杆",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2,
+        3
+      ],
+      "specification": true
+    },
+    {
+      "id": "34",
+      "name": "足垫",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2,
+        3
+      ],
+      "specification": true
+    },
+    {
+      "id": "35",
+      "name": "髋俯仰驱动器",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2,
+        3
+      ],
+      "specification": true
+    },
+    {
+      "id": "36",
+      "name": "膝关节驱动器",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2,
+        3
+      ],
+      "specification": true
+    },
+    {
+      "id": "37",
+      "name": "足端接触传感器",
+      "figures": [
+        2
+      ],
+      "claims": [
+        3
+      ],
+      "specification": true
+    },
+    {
+      "id": "38",
+      "name": "常闭制动器",
+      "figures": [
+        2
+      ],
+      "claims": [
+        3,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "4",
+      "name": "导航双目相机",
+      "figures": [
+        1
+      ],
+      "claims": [
+        1
+      ],
+      "specification": true
+    },
+    {
+      "id": "5",
+      "name": "回转底座",
+      "figures": [
+        1,
+        3
+      ],
+      "claims": [
+        1,
+        4,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "51",
+      "name": "回转驱动器",
+      "figures": [
+        3
+      ],
+      "claims": [
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "52",
+      "name": "中空回转轴",
+      "figures": [
+        3
+      ],
+      "claims": [
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "53",
+      "name": "俯仰支架",
+      "figures": [
+        3
+      ],
+      "claims": [
+        1,
+        4,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "54",
+      "name": "俯仰驱动器",
+      "figures": [
+        3
+      ],
+      "claims": [
+        2,
+        3,
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "55",
+      "name": "检测舱",
+      "figures": [
+        1,
+        3
+      ],
+      "claims": [
+        1,
+        4,
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "56",
+      "name": "机械限位件",
+      "figures": [
+        3
+      ],
+      "claims": [
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "57",
+      "name": "线缆",
+      "figures": [
+        3
+      ],
+      "claims": [
+        4,
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "6",
+      "name": "检测双目相机",
+      "figures": [
+        3
+      ],
+      "claims": [
+        1,
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "7",
+      "name": "热成像相机",
+      "figures": [
+        3
+      ],
+      "claims": [
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "8",
+      "name": "可见光补光灯",
+      "figures": [
+        3
+      ],
+      "claims": [
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "9",
+      "name": "近红外补光灯",
+      "figures": [
+        3
+      ],
+      "claims": [
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "10",
+      "name": "边缘计算单元",
+      "figures": [
+        4
+      ],
+      "claims": [
+        1,
+        5,
+        6,
+        7,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "11",
+      "name": "运动控制器",
+      "figures": [
+        4
+      ],
+      "claims": [
+        1,
+        3,
+        6,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "12",
+      "name": "电池模组",
+      "figures": [
+        4
+      ],
+      "claims": [
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "13",
+      "name": "导热隔板",
+      "figures": [
+        4
+      ],
+      "claims": [
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "14",
+      "name": "外置散热鳍片",
+      "figures": [
+        4
+      ],
+      "claims": [
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "15",
+      "name": "急停开关",
+      "figures": [
+        1,
+        4
+      ],
+      "claims": [
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "16",
+      "name": "前部防撞触条",
+      "figures": [
+        1,
+        4
+      ],
+      "claims": [
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "17",
+      "name": "声光提示器",
+      "figures": [
+        1,
+        4
+      ],
+      "claims": [
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "18",
+      "name": "电池导轨",
+      "figures": [
+        4
+      ],
+      "claims": [
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "19",
+      "name": "惯性姿态传感器",
+      "figures": [
+        4
+      ],
+      "claims": [
+        3
+      ],
+      "specification": true
+    }
+  ],
+  "figures": [
+    {
+      "fig": 1,
+      "kind": "lineart"
+    },
+    {
+      "fig": 2,
+      "kind": "lineart"
+    },
+    {
+      "fig": 3,
+      "kind": "lineart"
+    },
+    {
+      "fig": 4,
+      "kind": "lineart"
+    }
+  ]
+}

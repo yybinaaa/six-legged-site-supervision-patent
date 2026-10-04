@@ -1,0 +1,727 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "id": "1",
+      "name": "盒体",
+      "figures": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "claims": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "2",
+      "name": "承载底架",
+      "figures": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "claims": [
+        1,
+        2,
+        5,
+        9
+      ],
+      "specification": true
+    },
+    {
+      "id": "3",
+      "name": "腿部总成",
+      "figures": [
+        1
+      ],
+      "claims": [
+        1,
+        2,
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "4",
+      "name": "双目相机",
+      "figures": [
+        1,
+        5,
+        6
+      ],
+      "claims": [
+        1,
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "10",
+      "name": "边缘计算单元",
+      "figures": [
+        6
+      ],
+      "claims": [
+        1,
+        8,
+        9,
+        10,
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "11",
+      "name": "运动控制器",
+      "figures": [
+        6
+      ],
+      "claims": [
+        1,
+        3,
+        5,
+        9,
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "12",
+      "name": "电池模组",
+      "figures": [
+        6
+      ],
+      "claims": [
+        9
+      ],
+      "specification": true
+    },
+    {
+      "id": "13",
+      "name": "导热隔板",
+      "figures": [
+        6
+      ],
+      "claims": [
+        10
+      ],
+      "specification": true
+    },
+    {
+      "id": "14",
+      "name": "外置散热鳍片",
+      "figures": [
+        6
+      ],
+      "claims": [
+        10
+      ],
+      "specification": true
+    },
+    {
+      "id": "15",
+      "name": "急停开关",
+      "figures": [
+        1,
+        6
+      ],
+      "claims": [
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "16",
+      "name": "前部防撞触条",
+      "figures": [
+        1,
+        6
+      ],
+      "claims": [
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "17",
+      "name": "声光提示器",
+      "figures": [
+        1,
+        6
+      ],
+      "claims": [
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "18",
+      "name": "电池导轨",
+      "figures": [
+        6
+      ],
+      "claims": [
+        9
+      ],
+      "specification": true
+    },
+    {
+      "id": "19",
+      "name": "惯性姿态传感器",
+      "figures": [
+        6
+      ],
+      "claims": [
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "22",
+      "name": "相机支架",
+      "figures": [
+        5
+      ],
+      "claims": [
+        1,
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "23",
+      "name": "关节轴承",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "24",
+      "name": "关节输出轴",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "25",
+      "name": "足端壳体",
+      "figures": [
+        3
+      ],
+      "claims": [
+        3,
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "26",
+      "name": "承力芯轴",
+      "figures": [
+        3
+      ],
+      "claims": [
+        3,
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "27",
+      "name": "导向套",
+      "figures": [
+        3
+      ],
+      "claims": [
+        3
+      ],
+      "specification": true
+    },
+    {
+      "id": "28",
+      "name": "球铰",
+      "figures": [
+        3
+      ],
+      "claims": [
+        3,
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "29",
+      "name": "防脱挡环",
+      "figures": [
+        3
+      ],
+      "claims": [
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "30",
+      "name": "限摆挡圈",
+      "figures": [
+        3
+      ],
+      "claims": [
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "31",
+      "name": "髋回转座",
+      "figures": [
+        2
+      ],
+      "claims": [
+        2,
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "32",
+      "name": "上腿杆",
+      "figures": [
+        2
+      ],
+      "claims": [
+        1,
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "33",
+      "name": "下腿杆",
+      "figures": [
+        2,
+        3
+      ],
+      "claims": [
+        1,
+        2,
+        3
+      ],
+      "specification": true
+    },
+    {
+      "id": "34",
+      "name": "足垫",
+      "figures": [
+        2,
+        3
+      ],
+      "claims": [
+        3,
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "35",
+      "name": "髋俯仰驱动器",
+      "figures": [
+        2,
+        6
+      ],
+      "claims": [
+        1,
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "36",
+      "name": "膝关节驱动器",
+      "figures": [
+        2,
+        6
+      ],
+      "claims": [
+        1,
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "37",
+      "name": "足端力传感器",
+      "figures": [
+        3,
+        6
+      ],
+      "claims": [
+        3,
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "38",
+      "name": "常闭制动器",
+      "figures": [
+        2,
+        6
+      ],
+      "claims": [
+        1,
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "39",
+      "name": "球面压头",
+      "figures": [
+        3
+      ],
+      "claims": [
+        3,
+        4
+      ],
+      "specification": true
+    },
+    {
+      "id": "40",
+      "name": "刚性安装板",
+      "figures": [
+        5
+      ],
+      "claims": [
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "41",
+      "name": "定位销",
+      "figures": [
+        5
+      ],
+      "claims": [
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "42",
+      "name": "窗口压框",
+      "figures": [
+        5
+      ],
+      "claims": [
+        6
+      ],
+      "specification": true
+    },
+    {
+      "id": "44",
+      "name": "密封圈",
+      "figures": [
+        4,
+        5
+      ],
+      "claims": [
+        6,
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "46",
+      "name": "关节减速器",
+      "figures": [
+        2
+      ],
+      "claims": [
+        1,
+        2
+      ],
+      "specification": true
+    },
+    {
+      "id": "47",
+      "name": "电机轴",
+      "figures": [
+        2
+      ],
+      "claims": [
+        1,
+        5
+      ],
+      "specification": true
+    },
+    {
+      "id": "48",
+      "name": "髋回转制动器",
+      "figures": [
+        2,
+        6
+      ],
+      "claims": [
+        5,
+        11
+      ],
+      "specification": true
+    },
+    {
+      "id": "57",
+      "name": "线缆",
+      "figures": [
+        4,
+        5
+      ],
+      "claims": [
+        8,
+        10
+      ],
+      "specification": true
+    },
+    {
+      "id": "58",
+      "name": "显示屏",
+      "figures": [
+        1,
+        4,
+        6
+      ],
+      "claims": [
+        1,
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "59",
+      "name": "屏幕压框",
+      "figures": [
+        4
+      ],
+      "claims": [
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "60",
+      "name": "翻盖遮罩",
+      "figures": [
+        1,
+        4
+      ],
+      "claims": [
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "61",
+      "name": "铰接件",
+      "figures": [
+        4
+      ],
+      "claims": [
+        7
+      ],
+      "specification": true
+    },
+    {
+      "id": "62",
+      "name": "信号接收组件",
+      "figures": [
+        1,
+        4,
+        6
+      ],
+      "claims": [
+        1,
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "63",
+      "name": "天线安装座",
+      "figures": [
+        4
+      ],
+      "claims": [
+        8
+      ],
+      "specification": true
+    },
+    {
+      "id": "64",
+      "name": "密封穿线接头",
+      "figures": [
+        4,
+        5
+      ],
+      "claims": [
+        8,
+        10
+      ],
+      "specification": true
+    },
+    {
+      "id": "65",
+      "name": "侧提手",
+      "figures": [
+        1,
+        4
+      ],
+      "claims": [],
+      "specification": true
+    },
+    {
+      "id": "66",
+      "name": "前部遮檐",
+      "figures": [
+        1,
+        5
+      ],
+      "claims": [
+        6
+      ],
+      "specification": true
+    }
+  ],
+  "figures": [
+    {
+      "fig": 1,
+      "title": "机器人总体结构及六足布置",
+      "covers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "15",
+        "16",
+        "17",
+        "58",
+        "60",
+        "62",
+        "65",
+        "66"
+      ]
+    },
+    {
+      "fig": 2,
+      "title": "单腿及承重关节装配",
+      "covers": [
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "38",
+        "23",
+        "24",
+        "46",
+        "47",
+        "48",
+        "2"
+      ]
+    },
+    {
+      "fig": 3,
+      "title": "足端导向测力结构",
+      "covers": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "34",
+        "37",
+        "39",
+        "33"
+      ]
+    },
+    {
+      "fig": 4,
+      "title": "后部屏幕与顶部接收组件安装结构",
+      "covers": [
+        "1",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "44"
+      ]
+    },
+    {
+      "fig": 5,
+      "title": "前部双目相机安装结构",
+      "covers": [
+        "1",
+        "2",
+        "4",
+        "22",
+        "40",
+        "41",
+        "42",
+        "44",
+        "57",
+        "64",
+        "66"
+      ]
+    },
+    {
+      "fig": 6,
+      "title": "盒体内供电导热及电气连接",
+      "covers": [
+        "1",
+        "2",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "18",
+        "19",
+        "15",
+        "16",
+        "17",
+        "38",
+        "48",
+        "35",
+        "36",
+        "4",
+        "58",
+        "62",
+        "37"
+      ]
+    }
+  ]
+}
