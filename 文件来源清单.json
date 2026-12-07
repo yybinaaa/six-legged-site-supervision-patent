@@ -2326,6 +2326,398 @@
       "source_sha256": "8b04aaa6febb7f420bbc82b6148d5c1d115b3c3512f921bd13862266f9ad20e9",
       "repository_sha256": "8b04aaa6febb7f420bbc82b6148d5c1d115b3c3512f921bd13862266f9ad20e9",
       "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/权利要求书.md",
+      "repository_path": "five-legged/current/claims.md",
+      "source_sha256": "ff9a117f84a7af39d8635e498c80cabc3b1a8255576f1d080290f021a19b8edc",
+      "repository_sha256": "ff9a117f84a7af39d8635e498c80cabc3b1a8255576f1d080290f021a19b8edc",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/说明书.md",
+      "repository_path": "five-legged/current/specification.md",
+      "source_sha256": "6d7d6d864c59a8f70d8af6fdfa62dfaf8f91850205130db7066fdd937ce5ead6",
+      "repository_sha256": "6d7d6d864c59a8f70d8af6fdfa62dfaf8f91850205130db7066fdd937ce5ead6",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/说明书摘要.md",
+      "repository_path": "five-legged/current/abstract.md",
+      "source_sha256": "f4e520f928a4bd76e543b157c72fcc39878a5dd344fc618aa0fdc860abb9a8ea",
+      "repository_sha256": "f4e520f928a4bd76e543b157c72fcc39878a5dd344fc618aa0fdc860abb9a8ea",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/说明书附图.md",
+      "repository_path": "five-legged/current/drawings.md",
+      "source_sha256": "5b82643fd0b49cafbcca1570d3eca71b63165c3c43ffef7ca5ed5fdc0309d22f",
+      "repository_sha256": "5b82643fd0b49cafbcca1570d3eca71b63165c3c43ffef7ca5ed5fdc0309d22f",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/修改对照与验收.md",
+      "repository_path": "five-legged/current/revisions.md",
+      "source_sha256": "58621b367e426943ea41bc6ef363756fc489facf0284a551a9854ab0e043cf15",
+      "repository_sha256": "58621b367e426943ea41bc6ef363756fc489facf0284a551a9854ab0e043cf15",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/问题清单.md",
+      "repository_path": "five-legged/current/questions.md",
+      "source_sha256": "db734624454651fec90cef08ce4520a940eee25707b2936379e8bb228da6370d",
+      "repository_sha256": "db734624454651fec90cef08ce4520a940eee25707b2936379e8bb228da6370d",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/工地施工质量巡检机器人_整机功能修订稿.docx",
+      "repository_path": "five-legged/current/application.docx",
+      "source_sha256": "8595107e8b76da8786451eda5dfa8bcb1d490fa97939e28bd50cb04478f0a56c",
+      "repository_sha256": "8595107e8b76da8786451eda5dfa8bcb1d490fa97939e28bd50cb04478f0a56c",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/工地施工质量巡检机器人_展示与审阅.pdf",
+      "repository_path": "five-legged/current/review.pdf",
+      "source_sha256": "ef42864c958267ccafa229b28fc3e83c34843158d9fa38851221e88fcdd71ca8",
+      "repository_sha256": "ef42864c958267ccafa229b28fc3e83c34843158d9fa38851221e88fcdd71ca8",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/验证计划.md",
+      "repository_path": "five-legged/current/validation.md",
+      "source_sha256": "82e00a084f1d642f234ca9771051e0d877d5c6a70c57de477aadd8be206c684f",
+      "repository_sha256": "82e00a084f1d642f234ca9771051e0d877d5c6a70c57de477aadd8be206c684f",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/figures/图1.png",
+      "repository_path": "five-legged/current/figures/图1.png",
+      "source_sha256": "6375c49d0da3999cbd890b2d852e9d83840de91a30702e579ab571452e645204",
+      "repository_sha256": "6375c49d0da3999cbd890b2d852e9d83840de91a30702e579ab571452e645204",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/figures/图2.png",
+      "repository_path": "five-legged/current/figures/图2.png",
+      "source_sha256": "30f43281576e2e1dfc2b3ab468c3caf5afdfabafddd0302be23dc5719cb7a014",
+      "repository_sha256": "30f43281576e2e1dfc2b3ab468c3caf5afdfabafddd0302be23dc5719cb7a014",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/figures/图3.png",
+      "repository_path": "five-legged/current/figures/图3.png",
+      "source_sha256": "6a0c802d74a56caf2a5246ce05184ad87fcbcaf6bca7e10138a79819c0de4659",
+      "repository_sha256": "6a0c802d74a56caf2a5246ce05184ad87fcbcaf6bca7e10138a79819c0de4659",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/figures/图4.png",
+      "repository_path": "five-legged/current/figures/图4.png",
+      "source_sha256": "3e739dfba4cd9267d484e67bc3a95ee3d52fbfff5904cb31a58e256981e541f0",
+      "repository_sha256": "3e739dfba4cd9267d484e67bc3a95ee3d52fbfff5904cb31a58e256981e541f0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/figures/图5.png",
+      "repository_path": "five-legged/current/figures/图5.png",
+      "source_sha256": "88dde947912a4706dc746e44c7a2ac5e244fdf2d15926089a4f39ee332357cd6",
+      "repository_sha256": "88dde947912a4706dc746e44c7a2ac5e244fdf2d15926089a4f39ee332357cd6",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/工地施工质量巡检机器人_20261026015534/figures/图6.png",
+      "repository_path": "five-legged/current/figures/图6.png",
+      "source_sha256": "4033d72e383df257492f549efb5101518bae91ddd55c21f76dd4356dfc8db22c",
+      "repository_sha256": "4033d72e383df257492f549efb5101518bae91ddd55c21f76dd4356dfc8db22c",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/权利要求书.md",
+      "repository_path": "five-legged/v8/claims.md",
+      "source_sha256": "1d688fd7d81cc265a1f60ed1d8014a396ac65ee7d76291b973838c5f92955c04",
+      "repository_sha256": "1d688fd7d81cc265a1f60ed1d8014a396ac65ee7d76291b973838c5f92955c04",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/说明书.md",
+      "repository_path": "five-legged/v8/specification.md",
+      "source_sha256": "e5228119c14a68a8acbda6b209c7612b81994502821baad36909b66d80cb1289",
+      "repository_sha256": "e5228119c14a68a8acbda6b209c7612b81994502821baad36909b66d80cb1289",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/说明书摘要.md",
+      "repository_path": "five-legged/v8/abstract.md",
+      "source_sha256": "f748856457bcc446b4e3f49f6ae6c04b755de1e7b99f584f49a1c4df2f6b0938",
+      "repository_sha256": "f748856457bcc446b4e3f49f6ae6c04b755de1e7b99f584f49a1c4df2f6b0938",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/说明书附图.md",
+      "repository_path": "five-legged/v8/drawings.md",
+      "source_sha256": "01116dad5549d231b4498963fd76173c7790cb3885883ed15cdd87188ae32e1f",
+      "repository_sha256": "01116dad5549d231b4498963fd76173c7790cb3885883ed15cdd87188ae32e1f",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/修订采纳记录.md",
+      "repository_path": "five-legged/v8/revisions.md",
+      "source_sha256": "6f2ed12791434e40784bbdeb5486f960502b9d613294a4dd79631b5a77cb834c",
+      "repository_sha256": "6f2ed12791434e40784bbdeb5486f960502b9d613294a4dd79631b5a77cb834c",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/问题清单.md",
+      "repository_path": "five-legged/v8/questions.md",
+      "source_sha256": "ec5eaf3b69e7b7779787a66e50d473f1686b3b866c92aec5159a6a617c0ae66c",
+      "repository_sha256": "ec5eaf3b69e7b7779787a66e50d473f1686b3b866c92aec5159a6a617c0ae66c",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/五足轮足式工地巡检机器人_v8尾足深化修订稿.docx",
+      "repository_path": "five-legged/v8/application.docx",
+      "source_sha256": "b57a99020530c07f8da87053a5618a71d2cbc01b1c1fb60e1ab5a22d5d67ecc5",
+      "repository_sha256": "b57a99020530c07f8da87053a5618a71d2cbc01b1c1fb60e1ab5a22d5d67ecc5",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/五足轮足式工地巡检机器人_v8展示与审阅.pdf",
+      "repository_path": "five-legged/v8/review.pdf",
+      "source_sha256": "155e76368c7b0f32b2ae1cad4932f6e6adef8eaf2957dc568969b0ff5a8baa24",
+      "repository_sha256": "155e76368c7b0f32b2ae1cad4932f6e6adef8eaf2957dc568969b0ff5a8baa24",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/验证计划.md",
+      "repository_path": "five-legged/v8/validation.md",
+      "source_sha256": "9e800f618af99ac74ecf13578f78ba94733240944dca6325f8ce60453e36d9ea",
+      "repository_sha256": "9e800f618af99ac74ecf13578f78ba94733240944dca6325f8ce60453e36d9ea",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图1.png",
+      "repository_path": "five-legged/v8/figures/图1.png",
+      "source_sha256": "3683d66367270f688d7f146a03b2a6e8e6a21fd8def4d99b3aa037ca166a60e6",
+      "repository_sha256": "3683d66367270f688d7f146a03b2a6e8e6a21fd8def4d99b3aa037ca166a60e6",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图2.png",
+      "repository_path": "five-legged/v8/figures/图2.png",
+      "source_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "repository_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图3.png",
+      "repository_path": "five-legged/v8/figures/图3.png",
+      "source_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "repository_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图4.png",
+      "repository_path": "five-legged/v8/figures/图4.png",
+      "source_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "repository_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图5.png",
+      "repository_path": "five-legged/v8/figures/图5.png",
+      "source_sha256": "086e7599086ae9e357adade8e83fbcf14e262d0490f3961e177894ff05375191",
+      "repository_sha256": "086e7599086ae9e357adade8e83fbcf14e262d0490f3961e177894ff05375191",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图6.png",
+      "repository_path": "five-legged/v8/figures/图6.png",
+      "source_sha256": "f2eeb8656b6af3282364801297359ff9f1cafc71920b6c074f8efb496ca2be36",
+      "repository_sha256": "f2eeb8656b6af3282364801297359ff9f1cafc71920b6c074f8efb496ca2be36",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图7.png",
+      "repository_path": "five-legged/v8/figures/图7.png",
+      "source_sha256": "08daceabf4ea484e365728a7ad516bce67e4109ce3363261c812c8f2ae05c9b7",
+      "repository_sha256": "08daceabf4ea484e365728a7ad516bce67e4109ce3363261c812c8f2ae05c9b7",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图8.png",
+      "repository_path": "five-legged/v8/figures/图8.png",
+      "source_sha256": "0540da503b0594ad86adfce9737b5909a52e79ba9ce379ae9405e8599df77a45",
+      "repository_sha256": "0540da503b0594ad86adfce9737b5909a52e79ba9ce379ae9405e8599df77a45",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图9.png",
+      "repository_path": "five-legged/v8/figures/图9.png",
+      "source_sha256": "d4ae247961ac97cdbc26c4dd640880b83d71c60d3c6ea8dad204b6f04d6140e5",
+      "repository_sha256": "d4ae247961ac97cdbc26c4dd640880b83d71c60d3c6ea8dad204b6f04d6140e5",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图10.png",
+      "repository_path": "five-legged/v8/figures/图10.png",
+      "source_sha256": "bf739b1a3fc3d51a0abda2889e31b82da3ae9480f38b687e5b25d809d8b65b9b",
+      "repository_sha256": "bf739b1a3fc3d51a0abda2889e31b82da3ae9480f38b687e5b25d809d8b65b9b",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图11.png",
+      "repository_path": "five-legged/v8/figures/图11.png",
+      "source_sha256": "e57f89f9ff7dde00003e1a4d56473e3bfd8ff1d3e37ef3752524aefd7fbb1542",
+      "repository_sha256": "e57f89f9ff7dde00003e1a4d56473e3bfd8ff1d3e37ef3752524aefd7fbb1542",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图12.png",
+      "repository_path": "five-legged/v8/figures/图12.png",
+      "source_sha256": "e5811d4d2e4f6bee16c934e675aa28259cd193dd195b3f0255054bfa216ccdbf",
+      "repository_sha256": "e5811d4d2e4f6bee16c934e675aa28259cd193dd195b3f0255054bfa216ccdbf",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025190212/figures/图13.png",
+      "repository_path": "five-legged/v8/figures/图13.png",
+      "source_sha256": "9bdd5d257728a5aedced5c23e7b668029768b4b9fafe1f20ad4374ffd33c4767",
+      "repository_sha256": "9bdd5d257728a5aedced5c23e7b668029768b4b9fafe1f20ad4374ffd33c4767",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/权利要求书.md",
+      "repository_path": "five-legged/v7/claims.md",
+      "source_sha256": "a101a4bc4dbd3eb48dc745cffec21bae3e05d03915245a04dde3631f02bd9b7e",
+      "repository_sha256": "a101a4bc4dbd3eb48dc745cffec21bae3e05d03915245a04dde3631f02bd9b7e",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/说明书.md",
+      "repository_path": "five-legged/v7/specification.md",
+      "source_sha256": "9bd9c93510c3e9d2cbea4d6639082bd3f7ca966cfec382bd8ae8684f1419ce8b",
+      "repository_sha256": "9bd9c93510c3e9d2cbea4d6639082bd3f7ca966cfec382bd8ae8684f1419ce8b",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/说明书摘要.md",
+      "repository_path": "five-legged/v7/abstract.md",
+      "source_sha256": "0790a23fe8c2854e6a4fec2a20174f370fd4b53f6085d2757e99b38d28e5c670",
+      "repository_sha256": "0790a23fe8c2854e6a4fec2a20174f370fd4b53f6085d2757e99b38d28e5c670",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/说明书附图.md",
+      "repository_path": "five-legged/v7/drawings.md",
+      "source_sha256": "c83ab42f9f7ea316896153ee2c5e3beaecca5edf32b26cff7601ce8a1b60b26a",
+      "repository_sha256": "c83ab42f9f7ea316896153ee2c5e3beaecca5edf32b26cff7601ce8a1b60b26a",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/修订采纳记录.md",
+      "repository_path": "five-legged/v7/revisions.md",
+      "source_sha256": "2eccec8f5c0ef14edee73cf39840408220478150ddb00aa6e276cf4fe918ffd6",
+      "repository_sha256": "2eccec8f5c0ef14edee73cf39840408220478150ddb00aa6e276cf4fe918ffd6",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/问题清单.md",
+      "repository_path": "five-legged/v7/questions.md",
+      "source_sha256": "329721a8e479035beeb0b719633ded9a899a8a660fc5782eb857a49033a23009",
+      "repository_sha256": "329721a8e479035beeb0b719633ded9a899a8a660fc5782eb857a49033a23009",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/五足轮足式工地巡检机器人_v7整合申请稿.docx",
+      "repository_path": "five-legged/v7/application.docx",
+      "source_sha256": "92a92c82233b257594d0ef6869008e62fefaf41c209e61b9ef0c07ab7b77be68",
+      "repository_sha256": "92a92c82233b257594d0ef6869008e62fefaf41c209e61b9ef0c07ab7b77be68",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/五足轮足式工地巡检机器人_v7展示与审阅.pdf",
+      "repository_path": "five-legged/v7/review.pdf",
+      "source_sha256": "d4c96cafa1516f4a2b0b0f6d494112ef612f253cf0cb57ced656c0def9944bdd",
+      "repository_sha256": "d4c96cafa1516f4a2b0b0f6d494112ef612f253cf0cb57ced656c0def9944bdd",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图1.png",
+      "repository_path": "five-legged/v7/figures/图1.png",
+      "source_sha256": "e57e17ca88ec312d65357e5405619b5d4a8e66b3751f1a5c9a73afb5e8af68d0",
+      "repository_sha256": "e57e17ca88ec312d65357e5405619b5d4a8e66b3751f1a5c9a73afb5e8af68d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图2.png",
+      "repository_path": "five-legged/v7/figures/图2.png",
+      "source_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "repository_sha256": "7e80820b666082e4891f40b0452addf4f6791b322b05b8834a93ef3b143c05d0",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图3.png",
+      "repository_path": "five-legged/v7/figures/图3.png",
+      "source_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "repository_sha256": "6807496e79f70a73398537500209d18b108bb98feb6bb651afa7fdaa17bbec28",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图4.png",
+      "repository_path": "five-legged/v7/figures/图4.png",
+      "source_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "repository_sha256": "aee9183b2b907919dbdfc50ebf4a6f1639d80f320a75b9515af9f05dd922ad85",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图5.png",
+      "repository_path": "five-legged/v7/figures/图5.png",
+      "source_sha256": "086e7599086ae9e357adade8e83fbcf14e262d0490f3961e177894ff05375191",
+      "repository_sha256": "086e7599086ae9e357adade8e83fbcf14e262d0490f3961e177894ff05375191",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图6.png",
+      "repository_path": "five-legged/v7/figures/图6.png",
+      "source_sha256": "f2eeb8656b6af3282364801297359ff9f1cafc71920b6c074f8efb496ca2be36",
+      "repository_sha256": "f2eeb8656b6af3282364801297359ff9f1cafc71920b6c074f8efb496ca2be36",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图7.png",
+      "repository_path": "five-legged/v7/figures/图7.png",
+      "source_sha256": "06e3102814e522dfdff93f74439f8196a945e9576bd8178f2b640336783c5d29",
+      "repository_sha256": "06e3102814e522dfdff93f74439f8196a945e9576bd8178f2b640336783c5d29",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图8.png",
+      "repository_path": "five-legged/v7/figures/图8.png",
+      "source_sha256": "f54dd41d70eba3cf00fea21d94d30f00df0568e1f97a525b0e5703e1bfdfaf5a",
+      "repository_sha256": "f54dd41d70eba3cf00fea21d94d30f00df0568e1f97a525b0e5703e1bfdfaf5a",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图9.png",
+      "repository_path": "five-legged/v7/figures/图9.png",
+      "source_sha256": "a48a2bbe012cf3f920b6eaff37332df7ed7fcc08c22b269b5c7f845458fb53d9",
+      "repository_sha256": "a48a2bbe012cf3f920b6eaff37332df7ed7fcc08c22b269b5c7f845458fb53d9",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图10.png",
+      "repository_path": "five-legged/v7/figures/图10.png",
+      "source_sha256": "bf739b1a3fc3d51a0abda2889e31b82da3ae9480f38b687e5b25d809d8b65b9b",
+      "repository_sha256": "bf739b1a3fc3d51a0abda2889e31b82da3ae9480f38b687e5b25d809d8b65b9b",
+      "supporting_record_paths_normalized": false
+    },
+    {
+      "source": "outputs/patent-application/五足轮足式工地巡检机器人_20261025170413/figures/图11.png",
+      "repository_path": "five-legged/v7/figures/图11.png",
+      "source_sha256": "e57f89f9ff7dde00003e1a4d56473e3bfd8ff1d3e37ef3752524aefd7fbb1542",
+      "repository_sha256": "e57f89f9ff7dde00003e1a4d56473e3bfd8ff1d3e37ef3752524aefd7fbb1542",
+      "supporting_record_paths_normalized": false
     }
   ],
   "derived_reading_files": [
@@ -2412,6 +2804,13 @@
       "repository_path": "01-讨论与设计/v5修改建议与v6采纳记录_20261004.md",
       "purpose": "v6目录导航或用户建议采纳记录",
       "repository_sha256": "52ca25334681ca30fafb9cfe1af984f5ca573f8aacf99ea35df84faa25dbc954"
+    }
+  ],
+  "additional_batches": [
+    {
+      "organized_date": "2026-12-07",
+      "directory": "five-legged/",
+      "scope": "五足发明稿 V7、V8 和整机功能修订稿"
     }
   ]
 }
